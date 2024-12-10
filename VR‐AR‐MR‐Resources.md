@@ -1,5 +1,3 @@
-Welcome to the VR-AR-MR-Resources wiki!
-
 Welcome to the comprehensive list of VR/AR/MR resources for developers, researchers, and enthusiasts.
 
 ---
