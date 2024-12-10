@@ -1,7 +1,5 @@
 Welcome to the VR-AR-MR-Resources wiki!
 
-# VR/AR/MR Resources
-https://github.com/Donald-Cunado/Donald-Cunado/wiki/_new
 Welcome to the comprehensive list of VR/AR/MR resources for developers, researchers, and enthusiasts.
 
 ---
