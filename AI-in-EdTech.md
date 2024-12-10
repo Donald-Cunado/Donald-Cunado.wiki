@@ -1,8 +1,8 @@
-# AI in EdTech: Exploring AI-based Tools to Personalize Learning and Improve Student Engagement 🤖🎓
+# AI in EdTech: Exploring AI-based Tools to Personalise Learning and Improve Student Engagement 🤖🎓
 
-This repository explores the role of **Artificial Intelligence (AI)** in **Educational Technology (EdTech)**, focusing on tools that personalize learning, improve student engagement, and provide data-driven insights. AI in education offers innovative solutions that enable more effective teaching, learning, and decision-making.
+This repository explores the role of **Artificial Intelligence (AI)** in **Educational Technology (EdTech)**, focusing on tools that personalise learning, improve student engagement, and provide data-driven insights. AI in education offers innovative solutions that enable more effective teaching, learning, and decision-making.
 
-## 1. **Personalized Learning**
+## 1. **Personalised Learning**
 AI-driven platforms adapt to each student's learning pace, style, and preferences, tailoring the content to their individual needs. This results in personalized learning experiences that can maximize engagement and understanding.
 
 ### Examples:
