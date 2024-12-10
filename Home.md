@@ -1,4 +1,4 @@
-Welcome to the VR-AR-MR-Resources wiki!
+[VR/AR/MR Resources](https://github.com/your-username/VR-AR-MR-Resources)Welcome to the VR-AR-MR-Resources wiki!
 
 # VR/AR/MR Resources
 
